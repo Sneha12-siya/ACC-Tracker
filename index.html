@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mission ACC For You</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="stars"></div>
+
+  <aside>
+    <div class="brand">
+      <div class="logo">✈</div>
+      <div>
+        <h2>Mission ACC</h2>
+        <p>Made with love</p>
+      </div>
+    </div>
+
+    <a href="#home">Home</a>
+    <a href="#love">For You</a>
+    <a href="#news">Live Affairs</a>
+    <a href="#tracker">Prep Tracker</a>
+    <a href="#quiz">Daily Quiz</a>
+    <a href="#bookmarks">Bookmarks</a>
+
+    <div class="side-love">
+      “Every officer is built one disciplined day at a time.”
+    </div>
+  </aside>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <span class="pill">AIR FORCE DREAM • ACC MISSION • DAILY DISCIPLINE</span>
+        <h1>Welcome, Officer Kempanna Sarapuri ❤️</h1>
+        <p>
+          This tracker is made specially for you — to help you stay updated,
+          track your ACC preparation, revise current affairs, and keep moving
+          closer to your dream.
+        </p>
+        <div class="hero-buttons">
+          <button onclick="loadNews()">Refresh Today’s Current Affairs</button>
+          <button class="ghost" onclick="document.getElementById('love').scrollIntoView()">Read My Message</button>
+        </div>
+      </div>
+
+      <div class="mission">
+        <div class="circle"><span id="progressValue">0%</span></div>
+        <h3>Mission Readiness</h3>
+        <p>ACC Preparation Progress</p>
+      </div>
+    </section>
+
+    <section id="love" class="love-card">
+      <span class="pill">A LITTLE NOTE FROM ME</span>
+      <h2>For the one I believe in ✨</h2>
+      <p>
+        I made this for you because I know how much your dreams matter.
+        Even when duty keeps us apart, I want this to feel like a small piece
+        of me standing beside you every day. Use this whenever you revise,
+        whenever you feel tired, or whenever you need one more push.
+      </p>
+      <p>
+        I am proud of your discipline, your uniform, your strength, and the
+        person you are becoming. One day, when you clear ACC and move closer
+        to officer life, I will be the happiest person cheering for you. ❤️✈️
+      </p>
+      <h3>Mission line: Discipline today, Commission tomorrow.</h3>
+    </section>
+
+    <section class="cards">
+      <div class="mini"><h2 id="todayCount">0</h2><p>Live Updates</p></div>
+      <div class="mini"><h2 id="bookmarkCount">0</h2><p>Saved News</p></div>
+      <div class="mini"><h2 id="completedCount">0</h2><p>Topics Completed</p></div>
+      <div class="mini"><h2 id="lastUpdated">--</h2><p>Last Updated</p></div>
+    </section>
+
+    <section id="news">
+      <div class="title">
+        <h2>Daily Live Current Affairs</h2>
+        <p>Defence, national, international, science, economy and sports updates.</p>
+      </div>
+
+      <div class="filters">
+        <button onclick="filterNews('All')" class="active filter">All</button>
+        <button onclick="filterNews('Defence')" class="filter">Defence</button>
+        <button onclick="filterNews('National')" class="filter">National</button>
+        <button onclick="filterNews('International')" class="filter">International</button>
+        <button onclick="filterNews('Science')" class="filter">Science</button>
+        <button onclick="filterNews('Economy')" class="filter">Economy</button>
+        <button onclick="filterNews('Sports')" class="filter">Sports</button>
+      </div>
+
+      <div id="loader">Loading live current affairs...</div>
+      <div id="newsGrid" class="grid"></div>
+    </section>
+
+    <section id="tracker">
+      <div class="title">
+        <h2>ACC Preparation Tracker</h2>
+        <p>Track progress. It gets saved automatically in the browser.</p>
+      </div>
+      <div id="topicGrid" class="grid"></div>
+    </section>
+
+    <section id="quiz">
+      <div class="title">
+        <h2>Daily Quiz From Live News</h2>
+        <p>Quick MCQs generated from current affairs headlines.</p>
+      </div>
+      <div id="quizBox" class="quiz"></div>
+    </section>
+
+    <section id="bookmarks">
+      <div class="title">
+        <h2>Revision Bookmarks</h2>
+        <p>Saved current affairs for later revision.</p>
+      </div>
+      <div id="bookmarkList" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
